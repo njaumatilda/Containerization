@@ -61,3 +61,15 @@ This project uses Docker to containerize the frontend and backend services.
    ```bash
    docker-compose down
    ```
+
+## Documentation
+
+The screenshots attached below show the application being accessed when the containers are running:
+
+### Running Containers:
+
+![Containers Started](screenshots/containers-running.jpg)
+
+### App Accessible:
+
+![Application](screenshots/app-accessible.jpg)
