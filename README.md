@@ -42,3 +42,22 @@ This application allows users to create a list of countries they'd like to visit
 - **Environment Management**: Separate configurations for different environments (development, staging, production) using environment variables.
 - **Security**: Sensitive information is managed using environment variables and Kubernetes Secrets.
 - **Documentation**: The project is well-documented to facilitate onboarding and maintenance.
+
+## Docker Setup and Usage
+
+This project uses Docker to containerize the frontend and backend services.
+
+### Prerequisites
+* Ensure you have [Docker](https://www.docker.com/) and [Docker Compose](https://docs.docker.com/compose/) installed on your machine.
+
+### Build and Run
+1. Navigate to the root directory of the project.
+2. Run the following command to build and start the containers:
+   ```bash
+   docker-compose up -d
+   ```
+- Once running, you can access the frontend at http://localhost:8080
+3. To stop the containers, press Ctrl + C in your terminal, or run:
+   ```bash
+   docker-compose down
+   ```
